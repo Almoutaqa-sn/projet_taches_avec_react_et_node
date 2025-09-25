@@ -1,0 +1,4 @@
+-- AlterTable
+ALTER TABLE `Tache` ADD COLUMN `vocal` VARCHAR(191) NULL,
+    ALTER COLUMN `creatorId` DROP DEFAULT,
+    ALTER COLUMN `updatedAt` DROP DEFAULT;
